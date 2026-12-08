@@ -1,0 +1,1 @@
+print("Hello FastApi Project!")

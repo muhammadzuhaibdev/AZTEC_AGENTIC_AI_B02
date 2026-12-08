@@ -1,0 +1,16 @@
+[project]
+name = "hello-fastapi"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "muhammadzuhaibdev",email = "hafizzuhaibazaad457@gmail.com"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi (>=0.165.2,<0.166.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
